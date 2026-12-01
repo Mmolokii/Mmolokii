@@ -1,77 +1,69 @@
 # Hi, I'm Mmoloki 👋
 
-Computer Science student building **quantitative systems, financial infrastructure, and high-performance software**.
+**Software engineer from Johannesburg, building reliable systems: real-time sync, security tooling and payments.**
 
-My work sits at the intersection of:
-- Quantitative finance
-- Software engineering
-- Data & machine learning
-- Real-world product systems
+I'm a Computer Science student at IIE Emeris (graduating 2027). I care about the unglamorous parts of software that decide whether it actually works: edits that survive a dropped connection, retries that don't double-charge, and performance numbers that come from a measured run, not a guess.
 
 ---
 
-## 🚀 Current Focus
+### 🔨 Building now
 
-I’m currently building a **JSE Alpha Research Engine**, a full-stack platform that includes:
+**[Lockstep](https://github.com/Mmolokii/lockstep)**: a real-time collaborative code editor in the browser. *TypeScript · Next.js · CodeMirror 6 · Yjs · Node · Postgres · Redis*
+Yjs handles the CRDT merging; everything around it is built by hand: the WebSocket sync server and wire protocol, reconnection, persistence, permissions and scaling.
+- **Done:** a from-scratch RGA text CRDT with convergence tests (20,000 randomised runs against both it and Yjs), and a local-first editor with 14 languages, live on [Vercel](https://lockstep-ebon.vercel.app)
+- **In progress:** the sync server: rate and size limits, backpressure, heartbeats, graceful drain, health checks, Prometheus metrics, and a client with capped full-jitter reconnection
+- E2E tests on Chromium, Firefox and WebKit, enforced bundle budgets, and every decision recorded as an ADR
 
-- 📊 Statistical signal research (factor models, ML signals)
-- ⚡ High-performance C++ backtesting engine (Python bindings)
-- 🧠 Portfolio optimisation (Black-Litterman, risk models)
-- 🌐 FastAPI backend + Next.js dashboard
-- 📈 Real-world market data (JSE equities)
+**[Trapline](https://github.com/Mmolokii/trapline)**: decoy credentials that catch macOS infostealers in the act. *Go · macOS Endpoint Security*
+It plants realistic decoy wallets, browser profiles and keys where stealers look. When a process touches one, it's identified, frozen and reported.
+- **Done:** the event pipeline from Apple's Endpoint Security, with delivery latency measured on a real Mac
+- **In progress:** the bait engine: decoy generators with anti-fingerprinting tests and a symlink-safe placement planner
+- A written threat model that's honest about what it can't do
 
----
-
-## 🧠 What I'm Learning & Applying
-
-### Quant & Data
-- Probability, statistics, time series
-- Factor investing & alpha research
-- Machine learning for financial signals
-- Portfolio construction & optimisation
-
-### Engineering
-- Python (research + data systems)
-- C++ (performance-critical systems)
-- TypeScript, React, Next.js (product layer)
-- API design (FastAPI)
-- Numerical methods & simulation
+**[surefetch](https://github.com/Mmolokii/surefetch)**: a typed HTTP client for TypeScript, with Zod-typed responses, typed errors, timeouts, and retries with idempotency keys so a lost response never charges anyone twice. *Just started.*
 
 ---
 
-## 🛠️ Key Projects (in progress)
+### 🚀 Built
 
-- **Alpha Research Engine** – end-to-end quant platform
-- **C++ Backtesting Engine** – sub-second portfolio simulation
-- **Options Pricing Library (PyPI)** – Black-Scholes, Greeks, Monte Carlo
-- **AfriData API** – financial data platform for African markets
+**[Crunch](https://github.com/Mmolokii/Crunch)**: a workload-awareness app for university students, built with Tshiamo Aphane and sponsored by the HIVE Student Innovation Programme.
+It reads a student's Brightspace calendar, scores how heavy each upcoming week will be, flags same-day clashes between high-stakes assessments, and gives lecturers an anonymised view of their cohort's load.
+*TanStack Start · Supabase Postgres with row-level security · a Next.js calendar-sync service*
 
----
+**[Lexicon](https://github.com/Mmolokii/Lexicon)**: a browser-based JSON explorer and diff tool in vanilla JavaScript, with zero dependencies.
 
-## 📍 Background
-
-Alongside my technical work, I’ve gained real-world experience working at Taggs — where I developed strong communication, problem-solving, and business awareness skills in a fast-paced retail environment.
-
-This experience shapes how I build:
-> not just technically correct systems, but useful ones.
+**Taggs storefront**: a rebuild of a live menswear store's Shopify theme with a custom design system. *(Client work, so the code is private.)*
 
 ---
 
-## 🎯 Direction
+### 💼 Experience
 
-I’m working towards roles in:
-- Quantitative Development
-- Quant Research Engineering
-- High-performance backend systems
+**Developer · Taggs** (menswear boutique, Sandton City), part-time
+Shopify theme development and data pipelines for a live retail store.
 
----
-
-## 📫 Contact
-
-- Email: mmoloki.kgolo@gmail.com  
-- LinkedIn: https://www.linkedin.com/in/mmoloki-kgololosego-00b182256/  
-- Location: Johannesburg, South Africa 🇿🇦  
+**University projects**
+Cloud and backend work in C#/.NET: Azure Functions with Table Storage, queues and an API gateway, containerised with Docker (group project), and a REST API with a SQL Server schema for an events platform.
 
 ---
 
-💡 *Building serious systems. Learning deeply. Shipping consistently.*
+### 🧰 Tech
+
+**Main stack:** TypeScript · Node.js · React · Next.js · PostgreSQL · Redis · Docker · GitHub Actions · Vitest · Playwright
+
+**Also worked with:** Go · Java · C# / .NET · Azure · SQL Server · Supabase · Kotlin · Shopify
+
+**How I work:** small PRs behind required CI checks, tests that prove the hard properties (convergence, no lost data), measured performance budgets, threat models for security work, and an ADR for every decision someone could ask "why?" about.
+
+---
+
+### ✍️ Writing
+
+I write up the hard problems I hit while building. First post coming January 2027.
+
+---
+
+### 📫 Get in touch
+
+I'm looking for **graduate software engineering roles starting in 2028**, and vacation work before then. Payments, fintech, developer tools and security especially.
+
+[LinkedIn](https://www.linkedin.com/in/mmoloki-kgololosego-00b182256) · [Email](mailto:mmoloki.kgolo@gmail.com) · Johannesburg, South Africa
